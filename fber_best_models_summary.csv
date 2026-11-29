@@ -1,7 +1,0 @@
-Dataset,Best Experts,Best Hidden,Best Lambda,Val Accuracy,Final Test Accuracy (Retrained),Total Grid Time (s)
-Iris,2,32,0.01,0.9333,1.0,0.0313
-Wine,2,32,0.01,0.9722,0.9722,0.038
-Breast Cancer,2,64,0.01,0.9649,0.9561,0.0427
-Digits,2,128,0.001,0.9556,0.9528,1.1093
-Make Moons,2,32,0.001,1.0,1.0,0.0478
-Make Circles,2,64,0.001,0.985,0.93,0.0905
