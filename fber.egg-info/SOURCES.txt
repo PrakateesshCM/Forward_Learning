@@ -1,0 +1,12 @@
+README.md
+setup.py
+fber/__init__.py
+fber/layers.py
+fber/network.py
+fber/utils.py
+fber.egg-info/PKG-INFO
+fber.egg-info/SOURCES.txt
+fber.egg-info/dependency_links.txt
+fber.egg-info/requires.txt
+fber.egg-info/top_level.txt
+tests/test_fber.py
